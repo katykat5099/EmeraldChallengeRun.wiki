@@ -10,7 +10,7 @@ Each Party slot is linked to a player based on a Chain system. For example, you 
 The encounters are randomzied in this ruleset. Since every Pokemon up to Gen 8 will be in this ROM, it can be anything matching the formula set for randomization up to that generation. Early on you should only find Stage 1 Pokemon, or Stageless Pokemon. But later you might find stronger Pokemon.
 
 Starter Pokemon can only be Pokemon that can Evolve 3 times (including in battle forms as a evolution)
-If you want to see a list of available Starter Pokemon, click [this](https://github.com/katykat5099/Katy-s-Challenge-Run/blob/expansion-things/src/pokemon.c#L6919-L7039) link. (this can be counted as a spoiler)
+If you want to see a list of available Starter Pokemon, click [this](https://github.com/katykat5099/EmeraldChallengeRun/blob/master/src/pokemon.c#L6920-L7040) link. (this can be counted as a spoiler)
 
 Most of the rules such as Pokemon deaths, limited captures, etc are coded into the ROM, but some things will have to be communicated, such as reporting a death to a chain member.
 
@@ -21,7 +21,7 @@ Most of the rules such as Pokemon deaths, limited captures, etc are coded into t
 
 There will be a total of 6 Chains representing each party slot. Once a pokemon is caught, unless it is sent to the PC it will immediatly represent a party slot. (Even if it were to be switched in battle, but it should be corrected asap.)
 
-To see the 6 Chains and their Members, please go to [this](https://github.com/katykat5099/SC-s-Challenge-Run/wiki/Chains) link. (If you are part of the Challenge Run, it is REQUIRED to go to that page)
+To see the 6 Chains and their Members, please go to ---- link. (If you are part of the Challenge Run, it is REQUIRED to go to that page)
 
 ***
 
@@ -37,10 +37,10 @@ Some tips if you don't want to be completely spoiled but need a heads up, findin
 
 **Guides:**
 
-[Form-changing items](https://github.com/katykat5099/Katy-s-Challenge-Run/wiki/Guide:-Form-changing-Items)
+[Form-changing items](https://github.com/katykat5099/EmeraldChallengeRun/wiki/Guide:-Form-changing-Items)
 
-[Evolution Items](https://github.com/katykat5099/Katy-s-Challenge-Run/wiki/Guide:-Evolution-methods)
+[Evolution Items](https://github.com/katykat5099/EmeraldChallengeRun/wiki/Guide:-Evolution-methods)
 
-[Mega Stones](https://github.com/katykat5099/Katy-s-Challenge-Run/wiki/Guide:-Mega-Stones)
+[Mega Stones](https://github.com/katykat5099/EmeraldChallengeRun/wiki/Guide:-Mega-Stones)
 
-[Tutors](https://github.com/katykat5099/Katy-s-Challenge-Run/wiki/Guide:-Tutors)
+[Tutors](https://github.com/katykat5099/EmeraldChallengeRun/wiki/Guide:-Tutors)
